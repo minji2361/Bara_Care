@@ -1,8 +1,7 @@
-// Demonstration-only gate. This is NOT authentication or authorization.
-const loginModal=document.getElementById('loginModal');
-function updateProfile(){
- const on=sessionStorage.getItem('bala_demo_login')==='1';
- document.getElementById('headerLogin').textContent=on?'로그아웃':'로그인';
+// @ts-nocheck — 시안(baro_draft.html)의 auth.js updateProfile()을 옮긴 코드.
+// 로그인 여부는 시연용 sessionStorage 대신 서버 세션(useAuth)에서 받는다.
+// 헤더 로그인/로그아웃 버튼 문구는 AuthNavItem 컴포넌트가 담당한다.
+export function applyLoginLabels(on){
  document.querySelectorAll('[data-test]').forEach(button=>{
    const original=button.dataset.originalText || button.textContent;
    button.dataset.originalText=original;
@@ -16,12 +15,3 @@ function updateProfile(){
   ? '로그인 화면에서 심층 검사로 표시되지만, 현재 시안의 검사는 로그인 전과 동일한 10문항입니다. 정식 심층 검사는 별도의 문항 및 검증 절차가 필요합니다. 이 검사는 진단 도구가 아니며 응답은 브라우저 안에서만 처리됩니다.'
   : '9가지 성향 유형의 특징을 참고해 새로 작성한 10문항 간이 탐색입니다. 공식·표준화 검사나 진단이 아니며 결과는 유형 후보를 제안할 뿐입니다. 응답은 브라우저 안에서만 처리됩니다.';
 }
-function logOut(){sessionStorage.removeItem('bala_demo_login');updateProfile();}
-document.getElementById('headerLogin').onclick=()=>{
- if(sessionStorage.getItem('bala_demo_login')==='1')logOut();
- else openModal(loginModal);
-};
-document.getElementById('demoLogin').onclick=()=>{
- sessionStorage.setItem('bala_demo_login','1'); updateProfile(); closeModals();
-};
-updateProfile();
