@@ -216,13 +216,16 @@ export default function HomePage() {
           </div>
         </div>
         <div className="container footer-note">
-          <div style={{ marginBottom: "14px", fontSize: "13px", fontWeight: "700", color: "#d4e4d7" }}>사업자 및 운영 정보</div>
-          <div className="business-grid">
-            <span>상호명: 발아 (가칭)</span><span>대표자명: 등록 정보 확인 후 기재</span>
-            <span>사업자등록번호: 등록 정보 확인 후 기재</span><span>사업장 소재지: 등록 정보 확인 후 기재</span>
-            <span>문의 연락처: 공식 채널 개설 후 기재</span><span>이메일: 공식 주소 확정 후 기재</span>
+          {/* 사업자 및 운영 정보 — 실제 정보 확정 전까지 숨김 (hidden 속성을 지우면 다시 보임) */}
+          <div hidden>
+            <div style={{ marginBottom: "14px", fontSize: "13px", fontWeight: "700", color: "#d4e4d7" }}>사업자 및 운영 정보</div>
+            <div className="business-grid">
+              <span>상호명: 발아 (가칭)</span><span>대표자명: 등록 정보 확인 후 기재</span>
+              <span>사업자등록번호: 등록 정보 확인 후 기재</span><span>사업장 소재지: 등록 정보 확인 후 기재</span>
+              <span>문의 연락처: 공식 채널 개설 후 기재</span><span>이메일: 공식 주소 확정 후 기재</span>
+            </div>
+            <p style={{ marginTop: "16px" }}>사업자 정보는 확인 전까지 예시 문구로만 표시합니다. 정식 운영 시 실제 등록 상태 및 개인정보 처리방침·이용약관을 공개해야 합니다.</p>
           </div>
-          <p style={{ marginTop: "16px" }}>사업자 정보는 확인 전까지 예시 문구로만 표시합니다. 정식 운영 시 실제 등록 상태 및 개인정보 처리방침·이용약관을 공개해야 합니다.</p>
           <div style={{ marginTop: "13px" }}>© 발아 · 홈페이지 디자인 시안. 미확인 운영 정보·자격·제휴 관계를 사실처럼 표시하지 않습니다.</div>
         </div>
       </footer>
