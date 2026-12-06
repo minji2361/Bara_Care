@@ -114,7 +114,7 @@ export default function HomePage() {
             <article className="card">
               <div className="card-top"><div className="illustration">💌</div><div><div className="eyebrow">Program 04 · Online</div><h3>응원의 롤페이퍼</h3></div></div>
               <p>누군가의 하루를 응원하는 한 문장을 남겨보세요. 짧은 말 한마디가 따뜻한 마음을 전할 수 있습니다.</p>
-              <ul><li>홈페이지에서 직접 응원 메시지 작성</li><li>작성한 메시지를 카드 형태로 확인</li><li>현재 시안에서는 내 브라우저에만 저장</li></ul>
+              <ul><li>홈페이지에서 직접 응원 메시지 작성</li><li>작성한 메시지를 카드 형태로 확인</li><li>다른 사람과 함께 보는 공유 기능은 추후 추가 예정</li></ul>
               <div className="card-action"><a className="btn outline" href="#rollpaper">응원 한마디 남기기 →</a></div>
             </article>
           </div>
@@ -141,11 +141,11 @@ export default function HomePage() {
             <div className="eyebrow">Words of encouragement</div>
             <h2 className="heading">오늘의 마음에<br />작은 응원을 심어주세요.</h2>
             <p className="sub">짧아도 괜찮아요. 누군가에게 건네고 싶은 따뜻한 한마디를 적어주세요.</p>
-          </div><span className="tag">💌 응원의 롤페이퍼 · 체험판</span></div>
+          </div><span className="tag">💌 응원의 롤페이퍼</span></div>
           <div className="roll-layout">
             <form className="roll-compose" id="rollForm">
               <h3 style={{ fontSize: "22px", margin: "0 0 8px" }}>응원 메시지 남기기</h3>
-              <p className="fine">이 페이지에서는 메시지가 내 브라우저에만 저장되며 다른 사람에게 공개되지 않습니다. 실제 공유형 롤페이퍼는 별도의 서버와 게시물 관리 기능이 필요합니다.</p>
+              <p className="fine">지금은 메시지가 내 브라우저에만 저장되며 다른 사람에게 공개되지 않습니다. 다른 사람과 함께 보는 공유 기능은 추후 추가될 예정입니다.</p>
               <label htmlFor="rollNickname">작성자 이름 또는 별명</label>
               <input id="rollNickname" type="text" maxLength={18} placeholder="예: 작은 새싹" required />
               <label htmlFor="rollMessage">전하고 싶은 응원의 말</label>
@@ -185,7 +185,7 @@ export default function HomePage() {
             <details className="accordion"><summary>심리 검사 및 상담은 어떻게 진행되나요?</summary><p>홈페이지에서는 무료 성향 테스트으로 가볍게 시작할 수 있고, 실제 상담이 운영될 경우 상담 방식·비용·회기·동의 절차를 별도 안내한 뒤 진행합니다.</p></details>
             <details className="accordion"><summary>집단 상담과 개인 상담은 어떻게 다른가요?</summary><p>집단 상담은 또래와 함께 대화를 나누는 방식이고, 개인 상담은 그림이나 문항을 매개로 상담 담당자와 일대일로 탐색하는 방식입니다. 구체적인 운영 조건은 확정 후 안내합니다.</p></details>
             <details className="accordion"><summary>고립감 및 정서 연구는 어떻게 참여하나요?</summary><p>연구 목적과 참여 조건, 동의·개인정보 관리 절차가 마련된 후 별도 안내합니다. 연구 참여는 상담 참여와 구분되는 자발적인 선택입니다.</p></details>
-            <details className="accordion"><summary>상담 내용과 개인정보는 어떻게 관리되나요?</summary><p>실제 운영 시 개인정보 이용 목적, 보관·삭제 기준, 접근 권한, 별도 전달 동의 절차를 명확히 고지해야 합니다. 현재 이 시안은 어떤 답변도 서버로 저장하지 않습니다.</p></details>
+            <details className="accordion"><summary>상담 내용과 개인정보는 어떻게 관리되나요?</summary><p>개인정보 이용 목적, 보관·삭제 기준, 접근 권한, 별도 전달 동의 절차는 추후 안내될 예정입니다. 현재 홈페이지의 성향 테스트와 롤페이퍼 내용은 서버에 저장되지 않습니다.</p></details>
           </div>
         </div>
       </section>
@@ -243,7 +243,7 @@ export default function HomePage() {
         <div className="modal" role="dialog" aria-modal="true" aria-labelledby="contactHeading">
           <button className="x" data-close="" aria-label="닫기">×</button>
           <h2 id="contactHeading">발아 프로그램 문의</h2>
-          <p>현재는 홈페이지 시안 단계라 문의가 실제로 전송되지는 않습니다. 아래 문구를 복사해 추후 공식 채널이 열리면 사용할 수 있습니다.</p>
+          <p>온라인 문의 접수 기능은 추후 추가될 예정입니다. 지금은 아래 문구를 복사해 두었다가 공식 채널이 열리면 사용할 수 있습니다.</p>
           <div className="fields">
             <label>관심 프로그램
               <select id="interestField">
