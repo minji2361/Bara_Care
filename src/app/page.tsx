@@ -205,7 +205,7 @@ export default function HomePage() {
         <div className="container">
           <div>
             <div className="brand"><i>🌱</i><div>발아<small>나를 이해하는 시간, 성장의 시작</small></div></div>
-            <p>발아는 자기이해와 마음 돌봄을 위한 상담 센터 홈페이지 시안입니다.<br />실제 운영 정보는 확인된 내용에 따라 별도 공개되어야 합니다.</p>
+            <p>발아는 자기이해와 마음 돌봄을 위한 상담 센터 홈페이지입니다.</p>
           </div>
           <div className="footer-links">
             <a href="#about">소개</a>
