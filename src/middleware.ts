@@ -97,6 +97,7 @@ export const config = {
     "/login",
     "/api/interview/:path*",
     "/api/participant/:path*",
+    "/api/profile/:path*",
     "/api/auth/me",
   ],
 };

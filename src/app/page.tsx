@@ -1,8 +1,13 @@
 import { AuthNavItem } from "@/components/AuthNavItem";
 import { DashboardNavItem } from "@/components/DashboardNavItem";
 import { HomeScripts } from "@/components/HomeScripts";
+import { ProfileCard } from "@/components/ProfileCard";
+import { getPublicProfile } from "@/lib/profile-server";
 
-export default function HomePage() {
+export default async function HomePage() {
+  // 상담사 프로필이 "공개"일 때만 소개 섹션을 보여준다.
+  const profile = await getPublicProfile();
+
   return (
     <>
       <header className="topbar">
@@ -172,6 +177,16 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {profile && (
+        <section className="section counselor" id="counselor">
+          <div className="container">
+            <div className="eyebrow">Counselor</div>
+            <h2 className="heading">상담사 소개</h2>
+            <ProfileCard profile={profile} />
+          </div>
+        </section>
+      )}
 
       <section className="section faq" id="faq">
         <div className="container faq-layout">

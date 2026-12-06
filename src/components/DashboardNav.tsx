@@ -27,6 +27,9 @@ export function DashboardNav() {
               <Link href="/interview">인터뷰</Link>
             </li>
             <li>
+              <Link href="/dashboard/profile">프로필</Link>
+            </li>
+            <li>
               <button type="button" className="dash-logout" onClick={() => logout()}>
                 로그아웃
               </button>

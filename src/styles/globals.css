@@ -236,3 +236,13 @@ button{cursor:pointer}
 :where(.dash-shell) :where(textarea){resize:vertical}
 :where(.dash-shell) :where(:disabled){cursor:default}
 .dash-shell{color:var(--ink)}
+
+/* ===== 상담사 소개 카드 (홈 섹션 + 프로필 미리보기) ===== */
+.counselor{background:#fff;padding-top:0}
+.profile-card{margin-top:28px}
+.profile-card .avatar{overflow:hidden;flex:none}
+.profile-card .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+.profile-name{margin:0 0 4px;font-size:24px;font-weight:800;letter-spacing:-.03em;color:var(--ink)}
+.team-box .profile-intro{font-size:15px;color:#4f6356;margin:6px 0 0;line-height:1.7}
+.profile-career{margin:14px 0 0;padding-left:18px;list-style:disc;color:#66766a;font-size:13px;line-height:1.85}
+.profile-career li{margin:2px 0}
