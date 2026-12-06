@@ -61,7 +61,7 @@ src/
     context/AuthContext.tsx  # 클라이언트 로그인 상태, 5분마다 세션 갱신
   components/
     AuthNavItem.tsx          # 홈 헤더 로그인/로그아웃 버튼
-    DashboardNavItem.tsx     # 로그인 시 홈 메뉴에 대시보드/인터뷰 추가
+    DashboardNavItem.tsx     # 로그인 시 홈 메뉴에 대시보드/인터뷰/프로필 추가
     DashboardNav.tsx         # 로그인 후 상단 메뉴: 홈 / 대시보드 / 인터뷰 / 로그아웃
     AuthShell.tsx            # 대시보드/인터뷰 공통 레이아웃
     HomeScripts.tsx          # 홈 시안 스크립트 실행
