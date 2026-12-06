@@ -226,7 +226,7 @@ export default function HomePage() {
             </div>
             <p style={{ marginTop: "16px" }}>사업자 정보는 확인 전까지 예시 문구로만 표시합니다. 정식 운영 시 실제 등록 상태 및 개인정보 처리방침·이용약관을 공개해야 합니다.</p>
           </div>
-          <div style={{ marginTop: "13px" }}>© 발아 · 홈페이지 디자인 시안. 미확인 운영 정보·자격·제휴 관계를 사실처럼 표시하지 않습니다.</div>
+          <div style={{ marginTop: "13px" }}>© 발아. All rights reserved.</div>
         </div>
       </footer>
 
