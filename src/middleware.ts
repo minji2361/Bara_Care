@@ -91,5 +91,12 @@ export async function middleware(request: NextRequest) {
 // 주의: /api/** 중 여기 없는 경로는 미들웨어가 보호하지 않는다.
 // 로그인이 필요한 API 라우트는 핸들러 안에서 isAuthenticated()를 직접 확인할 것.
 export const config = {
-  matcher: ["/dashboard/:path*", "/interview/:path*", "/login", "/api/auth/me"],
+  matcher: [
+    "/dashboard/:path*",
+    "/interview/:path*",
+    "/login",
+    "/api/interview/:path*",
+    "/api/participant/:path*",
+    "/api/auth/me",
+  ],
 };

@@ -67,6 +67,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       throw new Error(data.error ?? "로그인에 실패했습니다.");
     }
 
+    if (data.supabaseConnected === false) {
+      const detail = data.supabaseError ? `\n\n${data.supabaseError}` : "";
+      alert(
+        `사이트 로그인은 되었지만 Supabase 연결에 실패했습니다. 서명 업로드·대상자 등록을 쓰려면 Supabase에 코치 계정을 등록한 뒤 다시 로그인해 주세요.${detail}`,
+      );
+    }
+
     await refreshAuth();
     router.replace("/");
   };
