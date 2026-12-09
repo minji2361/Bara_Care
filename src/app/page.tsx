@@ -2,11 +2,12 @@ import { AuthNavItem } from "@/components/AuthNavItem";
 import { DashboardNavItem } from "@/components/DashboardNavItem";
 import { HomeScripts } from "@/components/HomeScripts";
 import { ProfileCard } from "@/components/ProfileCard";
+import { isAuthenticated } from "@/lib/auth";
 import { getPublicProfile } from "@/lib/profile-server";
 
 export default async function HomePage() {
-  // 상담사 프로필이 "공개"일 때만 소개 섹션을 보여준다.
-  const profile = await getPublicProfile();
+  // 로그인한 경우에만, 그리고 상담사 프로필이 "공개"일 때만 소개 섹션을 보여준다.
+  const profile = (await isAuthenticated()) ? await getPublicProfile() : null;
 
   return (
     <>
