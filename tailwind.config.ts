@@ -49,6 +49,7 @@ const config: Config = {
     "./src/app/dashboard/**/*.{ts,tsx}",
     "./src/app/interview/**/*.{ts,tsx}",
     "./src/components/Drawbox.tsx",
+    "./src/components/rollpaper/**/*.{ts,tsx}",
   ],
   corePlugins: {
     // Tailwind 기본 reset은 홈 화면 스타일을 바꾸므로 끄고, globals.css에서 .dash-shell 안에만 적용한다.
