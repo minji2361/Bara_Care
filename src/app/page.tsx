@@ -151,11 +151,11 @@ export default async function HomePage() {
           <div className="roll-layout">
             <form className="roll-compose" id="rollForm">
               <h3 style={{ fontSize: "22px", margin: "0 0 8px" }}>응원 메시지 남기기</h3>
-              <p className="fine">지금은 메시지가 내 브라우저에만 저장되며 다른 사람에게 공개되지 않습니다. 다른 사람과 함께 보는 공유 기능은 추후 추가될 예정입니다.</p>
+              <p className="fine">응원 메시지 남기기는 준비 중입니다. 곧 열릴 예정이니 조금만 기다려 주세요.</p>
               <label htmlFor="rollNickname">작성자 이름 또는 별명</label>
-              <input id="rollNickname" type="text" maxLength={18} placeholder="예: 작은 새싹" required />
+              <input id="rollNickname" type="text" maxLength={18} placeholder="예: 작은 새싹" />
               <label htmlFor="rollMessage">전하고 싶은 응원의 말</label>
-              <textarea id="rollMessage" maxLength={180} placeholder="오늘도 충분히 애쓰고 있어요. 당신의 속도로 자라나길 응원합니다." required></textarea>
+              <textarea id="rollMessage" maxLength={180} placeholder="오늘도 충분히 애쓰고 있어요. 당신의 속도로 자라나길 응원합니다."></textarea>
               <div className="fine" id="rollCounter">0 / 180자</div>
               <button type="submit" className="btn">내 롤페이퍼에 붙이기 →</button>
               <div className="roll-status" id="rollStatus" aria-live="polite"></div>
