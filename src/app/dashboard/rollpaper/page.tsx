@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 
+import { BannedWordsPanel } from '@/components/rollpaper/BannedWordsPanel';
 import { brandColor } from '@/lib/brandcolor';
 
 const TABS = [
@@ -51,10 +52,16 @@ export default function RollpaperAdminPage() {
                 className="rounded-2xl border border-gray-200 bg-white p-8 shadow-sm"
             >
                 <h2 className="text-xl font-bold mb-2">{current.label}</h2>
-                <p className="text-gray-600">{current.description}</p>
-                <p className="mt-6 rounded-xl border border-dashed border-gray-300 px-4 py-10 text-center text-gray-500">
-                    준비 중입니다.
-                </p>
+                {current.id === 'banned-words' ? (
+                    <BannedWordsPanel />
+                ) : (
+                    <>
+                        <p className="text-gray-600">{current.description}</p>
+                        <p className="mt-6 rounded-xl border border-dashed border-gray-300 px-4 py-10 text-center text-gray-500">
+                            준비 중입니다.
+                        </p>
+                    </>
+                )}
             </section>
         </main>
     );
