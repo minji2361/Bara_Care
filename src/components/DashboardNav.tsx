@@ -30,6 +30,9 @@ export function DashboardNav() {
               <Link href="/dashboard/profile">프로필</Link>
             </li>
             <li>
+              <Link href="/dashboard/rollpaper">롤페이퍼 관리</Link>
+            </li>
+            <li>
               <button type="button" className="dash-logout" onClick={() => logout()}>
                 로그아웃
               </button>
