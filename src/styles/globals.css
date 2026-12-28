@@ -110,7 +110,9 @@ button{cursor:pointer}
 .accordion[open] summary::after{content:'−'}
 .accordion p{margin:0 0 22px;font-size:13px;color:#778476;line-height:1.9}
 .cta{background:#2f5843;color:#fff;position:relative;overflow:hidden}
-.cta::after{content:'✳';position:absolute;font-size:430px;right:-50px;top:-220px;color:#ffffff08}
+.cta::after{content:'';position:absolute;width:430px;height:430px;right:-50px;top:-220px;pointer-events:none;
+  /* 글자(✳)로 두면 iOS가 이모지(초록 네모)로 바꿔 그려서, 같은 모양을 SVG 이미지로 그린다. */
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg stroke='%23fff' stroke-opacity='.035' stroke-width='9' stroke-linecap='round'%3E%3Cpath d='M50 6v88M6 50h88M19 19l62 62M81 19L19 81'/%3E%3C/g%3E%3C/svg%3E") center/contain no-repeat}
 .cta .container{display:flex;align-items:center;justify-content:space-between;gap:30px}
 .cta h2{font-size:clamp(31px,4vw,46px);line-height:1.43;margin:12px 0 13px}
 .cta p{font-size:14px;color:#d0e4d1;line-height:1.9}
